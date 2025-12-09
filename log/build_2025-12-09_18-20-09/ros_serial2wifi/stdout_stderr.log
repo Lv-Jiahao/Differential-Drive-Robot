@@ -1,0 +1,27 @@
+/home/haney/.local/lib/python3.8/site-packages/setuptools/_distutils/dist.py:261: UserWarning: Unknown distribution option: 'tests_require'
+  warnings.warn(msg)
+running egg_info
+writing ../../build/ros_serial2wifi/ros_serial2wifi.egg-info/PKG-INFO
+writing dependency_links to ../../build/ros_serial2wifi/ros_serial2wifi.egg-info/dependency_links.txt
+writing entry points to ../../build/ros_serial2wifi/ros_serial2wifi.egg-info/entry_points.txt
+writing requirements to ../../build/ros_serial2wifi/ros_serial2wifi.egg-info/requires.txt
+writing top-level names to ../../build/ros_serial2wifi/ros_serial2wifi.egg-info/top_level.txt
+reading manifest file '../../build/ros_serial2wifi/ros_serial2wifi.egg-info/SOURCES.txt'
+writing manifest file '../../build/ros_serial2wifi/ros_serial2wifi.egg-info/SOURCES.txt'
+running build
+running build_py
+copying ros_serial2wifi/__init__.py -> /home/haney/Project/Micro-ros/build/ros_serial2wifi/build/lib/ros_serial2wifi
+copying ros_serial2wifi/tcpserver.py -> /home/haney/Project/Micro-ros/build/ros_serial2wifi/build/lib/ros_serial2wifi
+copying ros_serial2wifi/udpserver.py -> /home/haney/Project/Micro-ros/build/ros_serial2wifi/build/lib/ros_serial2wifi
+running install
+running install_lib
+running install_data
+copying resource/ros_serial2wifi -> /home/haney/Project/Micro-ros/install/ros_serial2wifi/share/ament_index/resource_index/packages
+copying package.xml -> /home/haney/Project/Micro-ros/install/ros_serial2wifi/share/ros_serial2wifi
+running install_egg_info
+removing '/home/haney/Project/Micro-ros/install/ros_serial2wifi/lib/python3.8/site-packages/ros_serial2wifi-0.0.0-py3.8.egg-info' (and everything under it)
+Copying ../../build/ros_serial2wifi/ros_serial2wifi.egg-info to /home/haney/Project/Micro-ros/install/ros_serial2wifi/lib/python3.8/site-packages/ros_serial2wifi-0.0.0-py3.8.egg-info
+running install_scripts
+Installing tcp_server script to /home/haney/Project/Micro-ros/install/ros_serial2wifi/lib/ros_serial2wifi
+Installing udp_server script to /home/haney/Project/Micro-ros/install/ros_serial2wifi/lib/ros_serial2wifi
+writing list of installed files to '/home/haney/Project/Micro-ros/build/ros_serial2wifi/install.log'

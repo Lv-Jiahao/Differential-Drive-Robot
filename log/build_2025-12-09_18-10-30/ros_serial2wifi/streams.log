@@ -1,0 +1,29 @@
+[0.465s] Invoking command in '/home/haney/Project/Micro-ros/src/ros_serial2wifi': PYTHONPATH=/home/haney/Project/Micro-ros/build/ros_serial2wifi/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/haney/Project/Micro-ros/install/ros_serial2wifi/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ros_serial2wifi build --build-base /home/haney/Project/Micro-ros/build/ros_serial2wifi/build install --record /home/haney/Project/Micro-ros/build/ros_serial2wifi/install.log --single-version-externally-managed install_data
+[0.544s] /home/haney/.local/lib/python3.8/site-packages/setuptools/_distutils/dist.py:261: UserWarning: Unknown distribution option: 'tests_require'
+[0.544s]   warnings.warn(msg)
+[0.592s] running egg_info
+[0.600s] writing ../../build/ros_serial2wifi/ros_serial2wifi.egg-info/PKG-INFO
+[0.600s] writing dependency_links to ../../build/ros_serial2wifi/ros_serial2wifi.egg-info/dependency_links.txt
+[0.600s] writing entry points to ../../build/ros_serial2wifi/ros_serial2wifi.egg-info/entry_points.txt
+[0.600s] writing requirements to ../../build/ros_serial2wifi/ros_serial2wifi.egg-info/requires.txt
+[0.600s] writing top-level names to ../../build/ros_serial2wifi/ros_serial2wifi.egg-info/top_level.txt
+[0.660s] reading manifest file '../../build/ros_serial2wifi/ros_serial2wifi.egg-info/SOURCES.txt'
+[0.660s] writing manifest file '../../build/ros_serial2wifi/ros_serial2wifi.egg-info/SOURCES.txt'
+[0.661s] running build
+[0.661s] running build_py
+[0.661s] copying ros_serial2wifi/__init__.py -> /home/haney/Project/Micro-ros/build/ros_serial2wifi/build/lib/ros_serial2wifi
+[0.661s] copying ros_serial2wifi/tcpserver.py -> /home/haney/Project/Micro-ros/build/ros_serial2wifi/build/lib/ros_serial2wifi
+[0.661s] copying ros_serial2wifi/udpserver.py -> /home/haney/Project/Micro-ros/build/ros_serial2wifi/build/lib/ros_serial2wifi
+[0.661s] running install
+[0.664s] running install_lib
+[0.672s] running install_data
+[0.672s] copying resource/ros_serial2wifi -> /home/haney/Project/Micro-ros/install/ros_serial2wifi/share/ament_index/resource_index/packages
+[0.672s] copying package.xml -> /home/haney/Project/Micro-ros/install/ros_serial2wifi/share/ros_serial2wifi
+[0.672s] running install_egg_info
+[0.681s] removing '/home/haney/Project/Micro-ros/install/ros_serial2wifi/lib/python3.8/site-packages/ros_serial2wifi-0.0.0-py3.8.egg-info' (and everything under it)
+[0.681s] Copying ../../build/ros_serial2wifi/ros_serial2wifi.egg-info to /home/haney/Project/Micro-ros/install/ros_serial2wifi/lib/python3.8/site-packages/ros_serial2wifi-0.0.0-py3.8.egg-info
+[0.681s] running install_scripts
+[0.704s] Installing tcp_server script to /home/haney/Project/Micro-ros/install/ros_serial2wifi/lib/ros_serial2wifi
+[0.705s] Installing udp_server script to /home/haney/Project/Micro-ros/install/ros_serial2wifi/lib/ros_serial2wifi
+[0.705s] writing list of installed files to '/home/haney/Project/Micro-ros/build/ros_serial2wifi/install.log'
+[0.718s] Invoked command in '/home/haney/Project/Micro-ros/src/ros_serial2wifi' returned '0': PYTHONPATH=/home/haney/Project/Micro-ros/build/ros_serial2wifi/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/haney/Project/Micro-ros/install/ros_serial2wifi/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ros_serial2wifi build --build-base /home/haney/Project/Micro-ros/build/ros_serial2wifi/build install --record /home/haney/Project/Micro-ros/build/ros_serial2wifi/install.log --single-version-externally-managed install_data

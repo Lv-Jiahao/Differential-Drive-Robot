@@ -1,0 +1,76 @@
+[0.129s] Invoking command in '/home/haney/Project/Micro-ros/build/ydlidar': /usr/bin/cmake --build /home/haney/Project/Micro-ros/build/ydlidar -- -j16 -l16
+[0.155s] [35m[1mScanning dependencies of target ydlidar_node[0m
+[0.162s] [ 18%] Built target ydlidar_client
+[0.177s] [ 27%] [32mBuilding CXX object CMakeFiles/ydlidar_node.dir/src/ydlidar_node.cpp.o[0m
+[0.782s] In file included from [01m[K/home/haney/Project/Micro-ros/src/ydlidar_ros2/sdk/include/serial.h:9[m[K,
+[0.782s]                  from [01m[K/home/haney/Project/Micro-ros/src/ydlidar_ros2/sdk/include/ydlidar_driver.h:54[m[K,
+[0.782s]                  from [01m[K/home/haney/Project/Micro-ros/src/ydlidar_ros2/sdk/include/CYdLidar.h:36[m[K,
+[0.782s]                  from [01m[K/home/haney/Project/Micro-ros/src/ydlidar_ros2/src/ydlidar_node.cpp:26[m[K:
+[0.782s] [01m[K/home/haney/Project/Micro-ros/src/ydlidar_ros2/sdk/include/v8stdint.h:[m[K In function ‘[01m[Kbool ydlidar::fileExists(std::string)[m[K’:
+[0.782s] [01m[K/home/haney/Project/Micro-ros/src/ydlidar_ros2/sdk/include/v8stdint.h:240:24:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kstat::st_ino[m[K’ [[01;35m[K-Wmissing-field-initializers[m[K]
+[0.782s]   240 |   struct stat info = {0[01;35m[K}[m[K;
+[0.782s]       |                        [01;35m[K^[m[K
+[0.782s] [01m[K/home/haney/Project/Micro-ros/src/ydlidar_ros2/sdk/include/v8stdint.h:240:24:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kstat::st_nlink[m[K’ [[01;35m[K-Wmissing-field-initializers[m[K]
+[0.782s] [01m[K/home/haney/Project/Micro-ros/src/ydlidar_ros2/sdk/include/v8stdint.h:240:24:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kstat::st_mode[m[K’ [[01;35m[K-Wmissing-field-initializers[m[K]
+[0.782s] [01m[K/home/haney/Project/Micro-ros/src/ydlidar_ros2/sdk/include/v8stdint.h:240:24:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kstat::st_uid[m[K’ [[01;35m[K-Wmissing-field-initializers[m[K]
+[0.782s] [01m[K/home/haney/Project/Micro-ros/src/ydlidar_ros2/sdk/include/v8stdint.h:240:24:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kstat::st_gid[m[K’ [[01;35m[K-Wmissing-field-initializers[m[K]
+[0.782s] [01m[K/home/haney/Project/Micro-ros/src/ydlidar_ros2/sdk/include/v8stdint.h:240:24:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kstat::__pad0[m[K’ [[01;35m[K-Wmissing-field-initializers[m[K]
+[0.782s] [01m[K/home/haney/Project/Micro-ros/src/ydlidar_ros2/sdk/include/v8stdint.h:240:24:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kstat::st_rdev[m[K’ [[01;35m[K-Wmissing-field-initializers[m[K]
+[0.783s] [01m[K/home/haney/Project/Micro-ros/src/ydlidar_ros2/sdk/include/v8stdint.h:240:24:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kstat::st_size[m[K’ [[01;35m[K-Wmissing-field-initializers[m[K]
+[0.783s] [01m[K/home/haney/Project/Micro-ros/src/ydlidar_ros2/sdk/include/v8stdint.h:240:24:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kstat::st_blksize[m[K’ [[01;35m[K-Wmissing-field-initializers[m[K]
+[0.783s] [01m[K/home/haney/Project/Micro-ros/src/ydlidar_ros2/sdk/include/v8stdint.h:240:24:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kstat::st_blocks[m[K’ [[01;35m[K-Wmissing-field-initializers[m[K]
+[0.783s] [01m[K/home/haney/Project/Micro-ros/src/ydlidar_ros2/sdk/include/v8stdint.h:240:24:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kstat::st_atim[m[K’ [[01;35m[K-Wmissing-field-initializers[m[K]
+[0.783s] [01m[K/home/haney/Project/Micro-ros/src/ydlidar_ros2/sdk/include/v8stdint.h:240:24:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kstat::st_mtim[m[K’ [[01;35m[K-Wmissing-field-initializers[m[K]
+[0.783s] [01m[K/home/haney/Project/Micro-ros/src/ydlidar_ros2/sdk/include/v8stdint.h:240:24:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kstat::st_ctim[m[K’ [[01;35m[K-Wmissing-field-initializers[m[K]
+[0.783s] [01m[K/home/haney/Project/Micro-ros/src/ydlidar_ros2/sdk/include/v8stdint.h:240:24:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kstat::__glibc_reserved[m[K’ [[01;35m[K-Wmissing-field-initializers[m[K]
+[0.784s] In file included from [01m[K/home/haney/Project/Micro-ros/src/ydlidar_ros2/sdk/include/ydlidar_driver.h:56[m[K,
+[0.784s]                  from [01m[K/home/haney/Project/Micro-ros/src/ydlidar_ros2/sdk/include/CYdLidar.h:36[m[K,
+[0.784s]                  from [01m[K/home/haney/Project/Micro-ros/src/ydlidar_ros2/src/ydlidar_node.cpp:26[m[K:
+[0.784s] [01m[K/home/haney/Project/Micro-ros/src/ydlidar_ros2/sdk/include/thread.h:[m[K In static member function ‘[01m[Kstatic Thread Thread::createThread(thread_proc_t, void*)[m[K’:
+[0.784s] [01m[K/home/haney/Project/Micro-ros/src/ydlidar_ros2/sdk/include/thread.h:43:76:[m[K [01;35m[Kwarning: [m[Kcast between incompatible function types from ‘[01m[Kthread_proc_t[m[K’ {aka ‘[01m[Klong unsigned int (*)(void*)[m[K’} to ‘[01m[Kvoid* (*)(void*)[m[K’ [[01;35m[K-Wcast-function-type[m[K]
+[0.784s]    43 | eate((pthread_t *)&thread_._handle, NULL, (void *(*)(void *))[01;35m[Kproc[m[K,
+[0.784s]       |                                                              [01;35m[K^~~~[m[K
+[0.784s] 
+[0.786s] In file included from [01m[K/home/haney/Project/Micro-ros/src/ydlidar_ros2/sdk/include/ydlidar_driver.h:58[m[K,
+[0.786s]                  from [01m[K/home/haney/Project/Micro-ros/src/ydlidar_ros2/sdk/include/CYdLidar.h:36[m[K,
+[0.786s]                  from [01m[K/home/haney/Project/Micro-ros/src/ydlidar_ros2/src/ydlidar_node.cpp:26[m[K:
+[0.786s] [01m[K/home/haney/Project/Micro-ros/src/ydlidar_ros2/sdk/include/help_info.h:[m[K In function ‘[01m[Kbool ydlidar::isSupportMotorCtrl(int)[m[K’:
+[0.786s] [01m[K/home/haney/Project/Micro-ros/src/ydlidar_ros2/sdk/include/help_info.h:414:8:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kret[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+[0.786s]   414 |   bool [01;35m[Kret[m[K = false;
+[0.786s]       |        [01;35m[K^~~[m[K
+[0.799s] [01m[K/home/haney/Project/Micro-ros/src/ydlidar_ros2/src/ydlidar_node.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[0.799s] [01m[K/home/haney/Project/Micro-ros/src/ydlidar_ros2/src/ydlidar_node.cpp:252:22:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<LaserPoint>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+[0.800s]   252 |       for(int i=0; [01;35m[Ki < scan.points.size()[m[K; i++) {
+[0.800s]       |                    [01;35m[K~~^~~~~~~~~~~~~~~~~~~~[m[K
+[1.699s] [ 36%] [32m[1mLinking CXX executable ydlidar_node[0m
+[1.795s] [100%] Built target ydlidar_node
+[1.800s] Invoked command in '/home/haney/Project/Micro-ros/build/ydlidar' returned '0': /usr/bin/cmake --build /home/haney/Project/Micro-ros/build/ydlidar -- -j16 -l16
+[1.801s] Invoking command in '/home/haney/Project/Micro-ros/build/ydlidar': /usr/bin/cmake --install /home/haney/Project/Micro-ros/build/ydlidar
+[1.806s] -- Install configuration: ""
+[1.806s] -- Installing: /home/haney/Project/Micro-ros/install/ydlidar/lib/ydlidar/ydlidar_node
+[1.806s] -- Set runtime path of "/home/haney/Project/Micro-ros/install/ydlidar/lib/ydlidar/ydlidar_node" to ""
+[1.806s] -- Installing: /home/haney/Project/Micro-ros/install/ydlidar/lib/ydlidar/ydlidar_client
+[1.807s] -- Set runtime path of "/home/haney/Project/Micro-ros/install/ydlidar/lib/ydlidar/ydlidar_client" to ""
+[1.807s] -- Installing: /home/haney/Project/Micro-ros/install/ydlidar/share/ydlidar/launch
+[1.807s] -- Installing: /home/haney/Project/Micro-ros/install/ydlidar/share/ydlidar/launch/ydlidar_launch.py
+[1.807s] -- Installing: /home/haney/Project/Micro-ros/install/ydlidar/share/ydlidar/launch/ydlidar.py
+[1.807s] -- Installing: /home/haney/Project/Micro-ros/install/ydlidar/share/ydlidar/params
+[1.807s] -- Installing: /home/haney/Project/Micro-ros/install/ydlidar/share/ydlidar/params/ydlidar.yaml
+[1.807s] -- Installing: /home/haney/Project/Micro-ros/install/ydlidar/share/ydlidar/startup
+[1.807s] -- Installing: /home/haney/Project/Micro-ros/install/ydlidar/share/ydlidar/startup/initenv.sh
+[1.807s] -- Installing: /home/haney/Project/Micro-ros/install/ydlidar/share/ament_index/resource_index/package_run_dependencies/ydlidar
+[1.807s] -- Installing: /home/haney/Project/Micro-ros/install/ydlidar/share/ament_index/resource_index/parent_prefix_path/ydlidar
+[1.807s] -- Installing: /home/haney/Project/Micro-ros/install/ydlidar/share/ydlidar/environment/ament_prefix_path.sh
+[1.807s] -- Installing: /home/haney/Project/Micro-ros/install/ydlidar/share/ydlidar/environment/ament_prefix_path.dsv
+[1.807s] -- Installing: /home/haney/Project/Micro-ros/install/ydlidar/share/ydlidar/environment/path.sh
+[1.807s] -- Installing: /home/haney/Project/Micro-ros/install/ydlidar/share/ydlidar/environment/path.dsv
+[1.807s] -- Installing: /home/haney/Project/Micro-ros/install/ydlidar/share/ydlidar/local_setup.bash
+[1.807s] -- Installing: /home/haney/Project/Micro-ros/install/ydlidar/share/ydlidar/local_setup.sh
+[1.808s] -- Installing: /home/haney/Project/Micro-ros/install/ydlidar/share/ydlidar/local_setup.zsh
+[1.808s] -- Installing: /home/haney/Project/Micro-ros/install/ydlidar/share/ydlidar/local_setup.dsv
+[1.808s] -- Installing: /home/haney/Project/Micro-ros/install/ydlidar/share/ydlidar/package.dsv
+[1.808s] -- Installing: /home/haney/Project/Micro-ros/install/ydlidar/share/ament_index/resource_index/packages/ydlidar
+[1.808s] -- Installing: /home/haney/Project/Micro-ros/install/ydlidar/share/ydlidar/cmake/ydlidarConfig.cmake
+[1.808s] -- Installing: /home/haney/Project/Micro-ros/install/ydlidar/share/ydlidar/cmake/ydlidarConfig-version.cmake
+[1.808s] -- Installing: /home/haney/Project/Micro-ros/install/ydlidar/share/ydlidar/package.xml
+[1.809s] Invoked command in '/home/haney/Project/Micro-ros/build/ydlidar' returned '0': /usr/bin/cmake --install /home/haney/Project/Micro-ros/build/ydlidar

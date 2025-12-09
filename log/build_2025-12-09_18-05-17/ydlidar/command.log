@@ -1,0 +1,4 @@
+Invoking command in '/home/haney/Project/Micro-ros/build/ydlidar': /usr/bin/cmake /home/haney/Project/Micro-ros/src/ydlidar_ros2 -DCMAKE_INSTALL_PREFIX=/home/haney/Project/Micro-ros/install/ydlidar
+Invoked command in '/home/haney/Project/Micro-ros/build/ydlidar' returned '0': /usr/bin/cmake /home/haney/Project/Micro-ros/src/ydlidar_ros2 -DCMAKE_INSTALL_PREFIX=/home/haney/Project/Micro-ros/install/ydlidar
+Invoking command in '/home/haney/Project/Micro-ros/build/ydlidar': /usr/bin/cmake --build /home/haney/Project/Micro-ros/build/ydlidar -- -j16 -l16
+Invoked command in '/home/haney/Project/Micro-ros/build/ydlidar' returned '2': /usr/bin/cmake --build /home/haney/Project/Micro-ros/build/ydlidar -- -j16 -l16
