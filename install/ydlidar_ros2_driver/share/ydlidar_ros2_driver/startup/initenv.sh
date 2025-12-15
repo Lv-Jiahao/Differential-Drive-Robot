@@ -1,1 +1,0 @@
-/home/haney/Project/Micro-ros/src/ydlidar_ros2_driver/startup/initenv.sh
