@@ -267,7 +267,7 @@ child_frame_id: base_footprint
 
 **多线程池**
 
-![image-20251212192337140](/home/haney/.config/Typora/typora-user-images/image-20251212192337140.png)
+![image-20251212192337140](./docs/images/image-20251212192337140.png)
 
 ```C++
 // ros_node.cpp  创建多个工作线程（默认 = CPU核心数） 
