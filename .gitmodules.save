@@ -1,0 +1,42 @@
+
+# 或者使用命令删除特定行
+sed -i '/ros_serial2wifi/,+2d' .gitmodules
+sed -i '/ydlidar_ros2/,+2d' .gitmodules
+
+
+[submodule "src/ydlidar_ros2"]
+
+path = src/ydlidar_ros2
+
+url = https://github.com/YDLIDAR/ydlidar_ros2.git
+
+[submodule "src/robot_gui"]
+
+path = src/robot_gui
+
+url = https://github.com/your-username/robot_gui.git
+
+[submodule "src/ros_serial2wifi"]
+
+path = src/ros_serial2wifi
+
+url = https://github.com/your-username/ros_serial2wifi.git
+
+[submodule "src/micro-ROS-Agent"]
+
+path = src/micro-ROS-Agent
+
+url = https://github.com/micro-ROS/micro-ROS-Agent.git
+
+[submodule "src/micro_ros_msgs"]
+
+path = src/micro_ros_msgs
+
+url = https://github.com/micro-ROS/micro_ros_msgs.git
+
+[submodule "example_motion_control"]
+
+path = example_motion_control
+
+url = https://github.com/Lv-Jiahao/Differential-Drive-Robot-Control.git
+
