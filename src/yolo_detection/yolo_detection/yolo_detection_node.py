@@ -17,7 +17,8 @@ class YOLODetectionNode(Node):
         # 声明参数
         self.declare_parameter('model_name', 'yolov8s.pt')
         self.declare_parameter('confidence_threshold', 0.5)
-        self.declare_parameter('device', 'cuda')
+        self.declare_parameter('device', 'cpu')
+        # self.declare_parameter('device', 'cuda')
         self.declare_parameter('publish_image', True)
         
         # 获取参数

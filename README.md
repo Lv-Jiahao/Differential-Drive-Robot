@@ -1,5 +1,11 @@
 ### 基于ros2的智能巡检机器人系统
 
+该项目构建了以Nuc11为上位机、esp32为下位机的异构硬件平台，通过集成Realsense D435 深度相机和激光雷达，结合YOLOv8视觉算法与qt5交互界面，实现了机器人环境感知与实时目标检测功能。
+
+<img src="/home/haney/.config/Typora/typora-user-images/image-20251221163654269.png" alt="image-20251221163654269" style="zoom: 33%;" />
+
+![image-20251221163821689](/home/haney/.config/Typora/typora-user-images/image-20251221163821689.png)
+
 **项目一键启动：**
 
 ```shell
@@ -9,12 +15,28 @@ colcon build
 source install/setup.bash
 ros2 launch fishbot_bringup bringup.launch.py
 
+# 启动导航
+cd ~/Project/Micro-ros
+colcon build
+source install/setup.bash
+ros2 launch fishbot_navigation2 navigation2.launch.py use_sim_time:=false
 
+ 
 # 一键启动D435相机、yolo、qt界面ui88   z
 cd ~/Project/Micro-ros
 colcon build
 source install/setup.bash
-ros2 launch robot_gui system_launch.py
+ros2 launch fishbot_bringup  yolo2qt.py
+
+# 键盘测试
+ros2 run teleop_twist_keyboard teleop_twist_keyboard --ros-args -r cmd_vel:=/cmd_vel
+
+# 建图 启动slamtoolbox
+ros2 launch slam_toolbox online_async_launch.py use_sim_time:=false
+ros2 launch slam_toolbox online_sync_launch.py use_sim_time:=False
+
+# 保存地图
+ros2 run nav2_map_server map_saver_cli -f map
 ```
 
 **项目 qt 控制面板**：
@@ -31,7 +53,10 @@ ros2 launch robot_gui system_launch.py
 │ 激光雷达     │ ──WiFi──> tcp_server ──> /tmp/tty_laser ──> ydlidar_node ──> /scan
 └─────────────┘
 
-┌─────────────┐
+
+
+
+
 │   ROS2 TF   │
 ├─────────────┤
 │ map (amcl) │
@@ -186,10 +211,6 @@ child_frame_id: base_footprint
 
 描述机器人模型的物理属性、几何结构、运动学等特性
 
-
-
-
-
 #### robot_gui
 
 ###### **Qt + ROS 跨线程通信  多线程模块**
@@ -276,8 +297,6 @@ ROS2系统
    ├─ onLaserReceived() → updateLaserScan()
    └─ onPathReceived() → updatePath()
 ```
-
-
 
 #### ydlidar_ros2 
 

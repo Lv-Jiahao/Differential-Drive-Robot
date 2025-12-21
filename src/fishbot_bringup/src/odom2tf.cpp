@@ -28,7 +28,11 @@ private:
     // 声明回调函数Odom回调函数，发布tf
     void odom_callback_(const nav_msgs::msg::Odometry::SharedPtr msg) {
         geometry_msgs::msg::TransformStamped transform;
-        transform.header = msg->header; // 复制消息头包括时间戳和框架ID
+        transform. header.stamp = this->get_clock()->now();  // 使用电脑当前时间
+        transform.header.frame_id = "odom";  // 明确设置 frame_id
+
+        // transform.header = msg->header; // 复制消息头包括时间戳和框架ID
+        
         transform.child_frame_id = msg->child_frame_id;
         transform.transform.translation.x = msg->pose.pose.position.x;
         transform.transform.translation.y = msg->pose.pose.position.y;

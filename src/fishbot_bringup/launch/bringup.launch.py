@@ -43,13 +43,19 @@ def generate_launch_description():
     # )
 
     # 2.串口模式
+    # microros_agent = launch_ros.actions.Node(
+    # package='micro_ros_agent',
+    # executable='micro_ros_agent',
+    # arguments=['serial', '--dev', '/dev/ttyUSB0', '-v6'],
+    # output='screen'
+    # )
+    # 2.串口模式（添加波特率）
     microros_agent = launch_ros.actions.Node(
-    package='micro_ros_agent',
-    executable='micro_ros_agent',
-    arguments=['serial', '--dev', '/dev/ttyUSB0', '-v6'],
-    output='screen'
+        package='micro_ros_agent',
+        executable='micro_ros_agent',
+        arguments=['serial', '--dev', '/dev/ttyUSB0', '-b', '115200', '-v6'],  # ← 添加这行
+        output='screen'
     )
-
 
         # 启动 雷达板 wifi接收数据，转上位机 虚拟串口
     # ros_serial2wifi = launch_ros.actions.Node(
@@ -63,19 +69,19 @@ def generate_launch_description():
     #     output='screen'
     # )
 
-    ros_serial2wifi = launch_ros.actions.Node(
-        package='ros_serial2wifi',
-        executable='tcp_server',
-        parameters=[{'serial_port': '/tmp/tty_laser',
-                                 'baudrate': 115200,
-                                'buffer_size': 16384,      # ↑ 增加到 16KB（从 8192）
-                                'timeout': 0.5,            # ↓ 减少超时（从 1.0 → 0.5）
-                                'tcp_nodelay': True,       # 禁用 Nagle 算法
-                                'read_timeout': 100        # 添加读取超时（毫秒）
+    # ros_serial2wifi = launch_ros.actions.Node(
+    #     package='ros_serial2wifi',
+    #     executable='tcp_server',
+    #     parameters=[{'serial_port': '/tmp/tty_laser',
+    #                              'baudrate': 115200,
+    #                             'buffer_size': 16384,      # ↑ 增加到 16KB（从 8192）
+    #                             'timeout': 0.5,            # ↓ 减少超时（从 1.0 → 0.5）
+    #                             'tcp_nodelay': True,       # 禁用 Nagle 算法
+    #                             'read_timeout': 100        # 添加读取超时（毫秒）
                      
-                     }],
-        output='screen'
-    )
+    #                  }],
+    #     output='screen'
+    # )
 
     # 启动雷达驱动
     ydlidar = launch.actions.IncludeLaunchDescription(
@@ -93,7 +99,7 @@ def generate_launch_description():
         urdf2tf,
         odom2tf,
         microros_agent,
-        ros_serial2wifi,
+        # ros_serial2wifi,
 
         ydlidar_delayed,
       
