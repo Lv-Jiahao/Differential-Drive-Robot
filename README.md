@@ -128,9 +128,12 @@ v_J = v - \frac{\omega \cdot l}{2}
 
 
 $$
-v = \frac{v_l + v_r}{2} \\
+v = \frac{v_l + v_r}{2} 
+$$
+$$
 \omega = \frac{v_r - v_l}{l}
 $$
+
 **逆运动学**（目标速度 → 电机速度）：
 
 ```
