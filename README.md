@@ -2,9 +2,9 @@
 
 该项目构建了以Nuc11为上位机、esp32为下位机的异构硬件平台，通过集成Realsense D435 深度相机和激光雷达，结合YOLOv8视觉算法与qt5交互界面，实现了机器人环境感知与实时目标检测功能。
 
-<img src="/home/haney/Micro-ros/Micro-ros/docs/images/image-20251221163654269.png" alt="image-20251221163654269" style="zoom: 33%;" />
+<img src="./docs/images/image-20251221163654269.png" alt="image-20251221163654269" style="zoom: 33%;" />
 
-<img src="/home/haney/Micro-ros/Micro-ros/docs/images/image-20251221163821689.png" alt="image-20251221163821689" style="zoom:50%;" />
+<img src="./docs/images/image-20251221163821689.png" alt="image-20251221163821689" style="zoom:50%;" />
 
 **项目一键启动：**
 
@@ -41,7 +41,7 @@ ros2 run nav2_map_server map_saver_cli -f map
 
 **项目 qt 控制面板**：
 
-![image-20251215132053636](/home/haney/Micro-ros/Micro-ros/docs/images/image-20251215132053636.png)
+<img src="./docs/images/image-20251215132053636.png" alt="image-20251221163821689" style="zoom:50%;" />
 
 **项目结构：**
 
@@ -173,7 +173,7 @@ ros2 launch fishbot_bringup urdf2tf.launch.py
 rqt
 ```
 
-![image-20251210224158652](/home/haney/Micro-ros/Micro-ros/docs/images/image-20251210224158652.png)
+![image-20251210224158652](./docs/images/image-20251210224158652.png)
 
 **odom2tf .cpp 节点**
 
@@ -190,7 +190,7 @@ header:
 child_frame_id: base_footprint
 ```
 
-![image](/home/haney/Micro-ros/Micro-ros/docs/images/image.png)
+![image](./docs/images/image.png)
 
 而在底层mirco ros里 定义了odom 话题的格式
 
@@ -205,7 +205,7 @@ child_frame_id: base_footprint
 
 **完整的TF tree**
 
-![image-20251211130510514](/home/haney/Micro-ros/Micro-ros/docs/images/image-20251211130510514.png)
+![image-20251211130510514](./docs/images/image-20251211130510514.png)
 
 #### **2.fishbot_description**
 
