@@ -88,13 +88,6 @@ ros2 run nav2_map_server map_saver_cli -f map
 
 **PID 公式**：
 
-```
-​```math
-output = K_p \cdot e + K_i \cdot \sum e + K_d \cdot \Delta e
-​```
-```
-
-
 $$
 output = K_p \cdot e + K_i \cdot \sum e + K_d \cdot \Delta e
 $$
@@ -117,7 +110,7 @@ void reset();                          // 重置控制器
 **正运动学**（电机速度 → 机器人速度）：
 
 $$
-v = \frac{v_l + v_r}{2} 
+v = \frac{v_l + v_r}{2}
 $$
 $$
 \omega = \frac{v_r - v_l}{l}
@@ -126,12 +119,17 @@ $$
 **逆运动学**（目标速度 → 电机速度）：
 
 $$
-v_l = v - \frac{l \cdot \omega}{2}\\
+v_l = v - \frac{l \cdot \omega}{2}
+$$
+$$
 v_r = v + \frac{l \cdot \omega}{2}
 $$
-其中 $l$ 为左右轮间距
+
+其中 $$l $$为左右轮间距
 
 **里程计更新**：
+
+
 $$
 \theta(t) = \theta(t-1) + \omega \cdot \Delta t
 $$
