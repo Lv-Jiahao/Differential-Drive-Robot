@@ -116,17 +116,6 @@ void reset();                          // 重置控制器
 
 **正运动学**（电机速度 → 机器人速度）：
 
-```
-​```math
-v_J = v - \frac{\omega \cdot l}{2}
-​```
-
-​```math
-\omega = \frac{v_r - v_l}{l}
-​```
-```
-
-
 $$
 v = \frac{v_l + v_r}{2} 
 $$
@@ -136,16 +125,6 @@ $$
 
 **逆运动学**（目标速度 → 电机速度）：
 
-```
-​```math
-v_l = v - \frac{l \cdot \omega}{2}
-​```
-​```math
-v_r = v + \frac{l \cdot \omega}{2}
-​```
-```
-
-
 $$
 v_l = v - \frac{l \cdot \omega}{2}\\
 v_r = v + \frac{l \cdot \omega}{2}
@@ -153,25 +132,18 @@ $$
 其中 $l$ 为左右轮间距
 
 **里程计更新**：
-
-```
-​```math
+$$
 \theta(t) = \theta(t-1) + \omega \cdot \Delta t
-​```
-​```math
+$$
+
+$$
 x(t) = x(t-1) + v \cdot \cos(\theta) \cdot \Delta t
-​```
-​```math
-y(t) = y(t-1) + v \cdot \sin(\theta) \cdot \Delta t
-​```
-```
-
+$$
 
 $$
-\theta(t) = \theta(t-1) + \omega \cdot \Delta t\\
-x(t) = x(t-1) + v \cdot \cos(\theta) \cdot \Delta t\\
 y(t) = y(t-1) + v \cdot \sin(\theta) \cdot \Delta t
 $$
+
 **Kinematics类接口**
 
 ```C++
